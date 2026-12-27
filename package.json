@@ -1,0 +1,29 @@
+{
+  "name": "astrava-deck",
+  "version": "0.1.0",
+  "description": "An accessible, framework-free carousel for HTML content, with touch navigation and thumbnail controls.",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./src/astrava-deck.d.ts",
+      "default": "./src/astrava-deck.js"
+    }
+  },
+  "files": [
+    "src"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Najib1213/astrava.git"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "offline": "node scripts/offline.js",
+    "format": "prettier --write src test scripts demo.js style.css index.html package.json"
+  },
+  "devDependencies": {
+    "playwright": "1.56.1",
+    "prettier": "3.6.2"
+  },
+  "license": "MIT"
+}
